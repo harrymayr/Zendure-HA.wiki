@@ -1,0 +1,1 @@
+Folgende Informationen über die Sensoren der einzelnen Zendure Geräte sind bekannt
