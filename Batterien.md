@@ -17,3 +17,8 @@ Folgende Sensor-Werte der Zendure Batterien werden ausgegeben
 | minimale Zellen-Spannung| X| X| X | X | X | X |
 | maximale Zellen-Spannung| X| X| X | X | X | X |
 | Lade/Entladestrom| -| -| X | ? | X | X |
+| Lade/Entladeleistung| X| X| X | X | X | X |
+| SOC| X| X| X | X | X | X |
+| Temperatur| X| X| X | X | X | X |
+| SW-Version| X| X| X | X | X | X |
+| SoH| X| X| - | ? | ? | ? |
