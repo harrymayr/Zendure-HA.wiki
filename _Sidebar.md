@@ -1,6 +1,5 @@
 [Home](Home)
 
-### German
-*[German](German)
-
-*[English](English)
+### Content
+* [German](German)
+* [English](English)
