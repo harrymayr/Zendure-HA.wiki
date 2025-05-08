@@ -3,5 +3,5 @@
 ### Content
 * [German](German)
 > * [Batterien](Batterien)
-> * [Batterien](Batterien)
+> * [Sensoren](Sensoren)
 * [English](English)
