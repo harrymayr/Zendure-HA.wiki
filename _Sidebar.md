@@ -1,7 +1,6 @@
 [Home](Home)
 
-### Content
-* [German](German)
+### [German](German)
 > * [Batterien](Batterien)
 > * [Sensoren](Sensoren)
 * [English](English)
