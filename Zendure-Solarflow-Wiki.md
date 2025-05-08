@@ -1,6 +1,6 @@
 [Home](Home)
 
 ### German
-[German](German)
+*[German](German)
 
-[English](English)
+*[English](English)
